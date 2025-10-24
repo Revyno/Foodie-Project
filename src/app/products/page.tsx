@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/table"
 
 import { Eye, Pencil } from "lucide-react"
-import { DeleteButton } from "./_componets/delete-button"
+import { DeleteButton } from "./_components/delete-button"
 import { getProducts } from "@/app/_actions/product"
 
 
